@@ -2,6 +2,21 @@
   "name": "react-native-windows",
   "entries": [
     {
+      "date": "Wed, 02 Dec 2026 18:57:29 GMT",
+      "version": "0.81.44",
+      "tag": "react-native-windows_v0.81.44",
+      "comments": {
+        "patch": [
+          {
+            "author": "anuagra@microsoft.com",
+            "package": "react-native-windows",
+            "commit": "8ac1d5f6b94fa0dfa903e7fccc65bf99a1f3623c",
+            "comment": "Apply origin policy checks when a same-origin request is redirected to another origin"
+          }
+        ]
+      }
+    },
+    {
       "date": "Fri, 20 Nov 2026 02:36:33 GMT",
       "version": "0.81.43",
       "tag": "react-native-windows_v0.81.43",
